@@ -1,0 +1,11 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "npm ci --prefix client && npm ci --prefix server --include=dev && npm run build --prefix client && npm run generate --prefix server",
+    "start": "npm run migrate --prefix server && npm start --prefix server"
+  }
+}
